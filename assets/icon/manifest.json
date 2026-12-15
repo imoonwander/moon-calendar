@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "slug": "moon-calendar",
+  "source": "source/calendar-icon.svg",
+  "background": "#00000000",
+  "assets": [
+    {
+      "path": "source/calendar-icon-1024.png",
+      "dimensions": "1024x1024",
+      "sha256": "375b42cf4ec883f85cca64035b38c2bceea10310e6e1805c1aab6497028f9b9c"
+    },
+    {
+      "path": "calendar-icon-512.png",
+      "dimensions": "512x512",
+      "sha256": "f26d7c651e832b583a49211a3ba662d2496ce06d12a3fb8697c10ec32464e273"
+    },
+    {
+      "path": "calendar-icon-256.png",
+      "dimensions": "256x256",
+      "sha256": "05f51bf5c514f8445564f68dcae308f1ce0b5e0dcaa795a2e77d50b25ffc0ec7"
+    },
+    {
+      "path": "calendar-icon-128.png",
+      "dimensions": "128x128",
+      "sha256": "c0216cd710ede1a235304e927041b12411b806e4121e5d070f9884f9ff9c20ea"
+    },
+    {
+      "path": "calendar-icon-64.png",
+      "dimensions": "64x64",
+      "sha256": "fddd2925f7b41eb21bef05dde54f4ac00c0e5088cf234236a9f61bce3a5e4e7d"
+    },
+    {
+      "path": "calendar-icon-32.png",
+      "dimensions": "32x32",
+      "sha256": "0575b9eeaeeb6a5338ea08151c9f9de7cd63a8a84ec3d7eae986d42153cf7a4e"
+    },
+    {
+      "path": "calendar-icon-16.png",
+      "dimensions": "16x16",
+      "sha256": "f49e84be62b9b994da406cff8bfe692baa6ea157e99aaee171c632f98caf0dbd"
+    },
+    {
+      "path": "calendar-github-avatar-400.png",
+      "dimensions": "400x400",
+      "sha256": "cef274fe6fea76a92c6a3a0213b32e0e9b1c4d4466483256fc2f7c4f939258f8"
+    },
+    {
+      "path": "calendar-social-preview-1280x640.png",
+      "dimensions": "1280x640",
+      "sha256": "8d780bcb4a8936c5df322813ea3fc7f13430e7b1d59668ff087a1cb955991f38"
+    },
+    {
+      "path": "source/calendar-icon.svg",
+      "sha256": "85ec24017d21449b748e70c22ad79dc7bbd099368db907e99c8461db8ec0d7a7"
+    },
+    {
+      "path": "source/calendar-menubar.svg",
+      "sha256": "bfde35d0350303ca07fb5e1c7fa94b0efb9b82b558f2236e81e78bc8975a5094"
+    },
+    {
+      "path": "Calendar.icns",
+      "sha256": "8278912891864f82ca6b9ad9c5906ca5060e0e33cd58855ddcfee3212395d230"
+    },
+    {
+      "path": "MenuBarIconTemplate.png",
+      "sha256": "9bcabfa4b928a95dd0a6085a7fb9ded92daa0f93c391dd1bbcf3c1d7c80f778d",
+      "dimensions": "20x20"
+    },
+    {
+      "path": "MenuBarIconTemplate@2x.png",
+      "sha256": "66fba6b4288dc2e63b97f8925b3b7d0025b7ec6356a8d6c16ecd199ef199780a",
+      "dimensions": "40x40"
+    }
+  ],
+  "approved_direction": "D (C lunar calendar v02)",
+  "layout_revision": "0.0.24: matching 30pt outlines and 40pt bindings for light and dark",
+  "ios_icon": {
+    "path": "iOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "sha256": "2d00917eeb42646f79a4b50c2a4def77604694e0979c5da175a551e2cdd211e6"
+  },
+  "light_icon": {
+    "source": "source/calendar-icon-light.svg",
+    "ios_path": "iOS/Assets.xcassets/AppIconLight.appiconset/Icon.png",
+    "sha256": "2d00917eeb42646f79a4b50c2a4def77604694e0979c5da175a551e2cdd211e6"
+  }
+}

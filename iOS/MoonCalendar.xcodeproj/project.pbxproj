@@ -1,0 +1,992 @@
+// !$*UTF8*$!
+{
+"archiveVersion" = 1;
+"classes" = {
+
+};
+"objectVersion" = 56;
+"objects" = {
+"AF66894E561D59AB56FAE42D" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "../Sources/CalendarTheme.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"BDE2317EC3C8D0B86BA6376D" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "../Sources/CalendarPreferences.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"BC9D1AE40251F97508A594C2" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "../Sources/LifeHourglassDrawing.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"C9C5B1C9245471BE45D936B7" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Shared/LifeTimer.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"394B0D54D17AF20D0732B558" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "App/LifeHourglassGeometry.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"B540FDF4E3361185A2BD4A80" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "../Sources/CalendarData.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"C2F4E01B53680F11D9795B27" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "../Sources/CalendarLanguage.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"778CE863592F552F14910980" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Shared/MobileCalendar.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"04507A3D7BA17DB7CAA1E15E" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Shared/WidgetCalendarLayout.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"A6AFE3F93CF834F8B5D71027" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Shared/WidgetCalendarContent.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"B9CF6BED02583BEA078685F6" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Shared/WidgetLifeContent.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"CB1E4F43AA957DAAED6E5246" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Widgets/WidgetOptions.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"4E16449AB9C35819185B4136" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "App/CalendarApp.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"EC51217FB9A335BC5C24AC88" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "App/LifeTimerView.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"508349B1B9C1EAE3C57DE898" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "App/PhoneIconSettings.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"E2E5EA8EAADC367CE1EC4EE7" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "App/PhoneCardDeck.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"806126DE12F3745BFDE26467" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "../Sources/CalendarWeather.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"AFA2A7170644D2F268BE8E3B" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "App/WeatherCardView.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"5C59B466DD9442CADC31C36E" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Widgets/CalendarWidgets.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"14BEC295B6E20E0D6A233329" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Tests/MobileCalendarTests.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"A80E23AD773008CDCF4BE3D2" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "Tests/CalendarUITests.swift";
+"sourceTree" = "SOURCE_ROOT";
+};
+"A7100EE64965AA0CC350C3BE" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text";
+"path" = "../LICENSE";
+"sourceTree" = "SOURCE_ROOT";
+};
+"F42BAB7C1A29B18225DE4690" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.json";
+"path" = "../Resources/hko-2026.json";
+"sourceTree" = "SOURCE_ROOT";
+};
+"AB7A2A5C7D171DF42F6201D4" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.json";
+"path" = "../Resources/holidays-cn-2026.json";
+"sourceTree" = "SOURCE_ROOT";
+};
+"6C36FFE920F24CEDB7CFDBFC" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "folder.assetcatalog";
+"path" = "Assets.xcassets";
+"sourceTree" = "SOURCE_ROOT";
+};
+"DF04DCF2D3153FD845D19938" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.plist.strings";
+"name" = "en";
+"path" = "../Resources/en.lproj/InfoPlist.strings";
+"sourceTree" = "SOURCE_ROOT";
+};
+"0B408C1B7FCC6E6439BCBEF8" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.plist.strings";
+"name" = "zh-Hans";
+"path" = "../Resources/zh-Hans.lproj/InfoPlist.strings";
+"sourceTree" = "SOURCE_ROOT";
+};
+"E2B69C9077F238FE54631436" = {
+"isa" = "PBXVariantGroup";
+"children" = (
+"DF04DCF2D3153FD845D19938",
+"0B408C1B7FCC6E6439BCBEF8",
+);
+"name" = "InfoPlist.strings";
+"sourceTree" = "<group>";
+};
+"91989DC13DC6359D71C449D8" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.plist.strings";
+"name" = "en";
+"path" = "../Resources/en.lproj/Localizable.strings";
+"sourceTree" = "<group>";
+};
+"DCDE0EB77D52D0E23DD4E7BA" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.plist.strings";
+"name" = "zh-Hans";
+"path" = "../Resources/zh-Hans.lproj/Localizable.strings";
+"sourceTree" = "<group>";
+};
+"D5EB3FB96FFFAFC5DBA47E5B" = {
+"isa" = "PBXVariantGroup";
+"children" = (
+"91989DC13DC6359D71C449D8",
+"DCDE0EB77D52D0E23DD4E7BA",
+);
+"name" = "Localizable.strings";
+"sourceTree" = "<group>";
+};
+"624A8F936E0903B5DF7F6FC4" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.plist.xml";
+"path" = "App/Info.plist";
+"sourceTree" = "SOURCE_ROOT";
+};
+"7C00590ED4574C49F4854542" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "text.plist.xml";
+"path" = "Widgets/Info.plist";
+"sourceTree" = "SOURCE_ROOT";
+};
+"D4BA3E507FFA613A63B5B840" = {
+"isa" = "PBXFileReference";
+"explicitFileType" = "wrapper.application";
+"includeInIndex" = 0;
+"path" = "CalendarPhone.app";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+"322AFC7651D00AB265CB8AF7" = {
+"isa" = "PBXFileReference";
+"explicitFileType" = "wrapper.app-extension";
+"includeInIndex" = 0;
+"path" = "CalendarWidgets.appex";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+"C905EF2668CD5F782E86FA88" = {
+"isa" = "PBXFileReference";
+"explicitFileType" = "wrapper.cfbundle";
+"includeInIndex" = 0;
+"path" = "CalendarPhoneTests.xctest";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+"E92EC71DE7B5B00D79567929" = {
+"isa" = "PBXFileReference";
+"explicitFileType" = "wrapper.cfbundle";
+"includeInIndex" = 0;
+"path" = "CalendarPhoneUITests.xctest";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+"FBDC4F23F93125BBEEAE800C" = {
+"isa" = "PBXGroup";
+"children" = (
+"D4BA3E507FFA613A63B5B840",
+"322AFC7651D00AB265CB8AF7",
+"C905EF2668CD5F782E86FA88",
+"E92EC71DE7B5B00D79567929",
+);
+"name" = "Products";
+"sourceTree" = "<group>";
+};
+"DC76E9F0C0006E8F919E0C51" = {
+"isa" = "PBXGroup";
+"children" = (
+"AF66894E561D59AB56FAE42D",
+"BDE2317EC3C8D0B86BA6376D",
+"BC9D1AE40251F97508A594C2",
+"C9C5B1C9245471BE45D936B7",
+"394B0D54D17AF20D0732B558",
+"B540FDF4E3361185A2BD4A80",
+"C2F4E01B53680F11D9795B27",
+"778CE863592F552F14910980",
+"04507A3D7BA17DB7CAA1E15E",
+"A6AFE3F93CF834F8B5D71027",
+"B9CF6BED02583BEA078685F6",
+"CB1E4F43AA957DAAED6E5246",
+"4E16449AB9C35819185B4136",
+"EC51217FB9A335BC5C24AC88",
+"508349B1B9C1EAE3C57DE898",
+"E2E5EA8EAADC367CE1EC4EE7",
+"806126DE12F3745BFDE26467",
+"AFA2A7170644D2F268BE8E3B",
+"5C59B466DD9442CADC31C36E",
+"14BEC295B6E20E0D6A233329",
+"A80E23AD773008CDCF4BE3D2",
+"A7100EE64965AA0CC350C3BE",
+"F42BAB7C1A29B18225DE4690",
+"AB7A2A5C7D171DF42F6201D4",
+"6C36FFE920F24CEDB7CFDBFC",
+"E2B69C9077F238FE54631436",
+"D5EB3FB96FFFAFC5DBA47E5B",
+"624A8F936E0903B5DF7F6FC4",
+"7C00590ED4574C49F4854542",
+"FBDC4F23F93125BBEEAE800C",
+);
+"sourceTree" = "<group>";
+};
+"8E3FC8C0B628B77ADC0E66BF" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "AF66894E561D59AB56FAE42D";
+};
+"C7DB5BF3C91697D78E41014B" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "BDE2317EC3C8D0B86BA6376D";
+};
+"6F00F7ED5E8D73214E581160" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "BC9D1AE40251F97508A594C2";
+};
+"80B10D29B4C3BC8F7B91E1F7" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "C9C5B1C9245471BE45D936B7";
+};
+"C2BEEF02231AF83F067F0BA1" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "394B0D54D17AF20D0732B558";
+};
+"32E7828677978F9B7754B03B" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "B540FDF4E3361185A2BD4A80";
+};
+"B97784D1F4383315F14830EE" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "C2F4E01B53680F11D9795B27";
+};
+"DBB128315CFC0CA83E2EC934" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "778CE863592F552F14910980";
+};
+"D3822787D62D594A07F1E31B" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "04507A3D7BA17DB7CAA1E15E";
+};
+"736B6FC027E9E31A263BCEE1" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "A6AFE3F93CF834F8B5D71027";
+};
+"EA00A4B36BE59AB87E2950CE" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "B9CF6BED02583BEA078685F6";
+};
+"5B93A2CE7E6A8B13B94968A6" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "CB1E4F43AA957DAAED6E5246";
+};
+"220C625EE848081CA0C60C89" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "5C59B466DD9442CADC31C36E";
+};
+"4F94F9E4C90387CD8789BD2A" = {
+"isa" = "PBXSourcesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"8E3FC8C0B628B77ADC0E66BF",
+"C7DB5BF3C91697D78E41014B",
+"6F00F7ED5E8D73214E581160",
+"80B10D29B4C3BC8F7B91E1F7",
+"C2BEEF02231AF83F067F0BA1",
+"32E7828677978F9B7754B03B",
+"B97784D1F4383315F14830EE",
+"DBB128315CFC0CA83E2EC934",
+"D3822787D62D594A07F1E31B",
+"736B6FC027E9E31A263BCEE1",
+"EA00A4B36BE59AB87E2950CE",
+"5B93A2CE7E6A8B13B94968A6",
+"220C625EE848081CA0C60C89",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"A68F26C8B87E9E2E5353DC77" = {
+"isa" = "PBXFrameworksBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"252E7859BE9594E555566109" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "A7100EE64965AA0CC350C3BE";
+};
+"52257B60BA903BA6B20D276F" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "F42BAB7C1A29B18225DE4690";
+};
+"B3A5616200757E05714AEC76" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "AB7A2A5C7D171DF42F6201D4";
+};
+"C090458CE951C9D2102232B3" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "E2B69C9077F238FE54631436";
+};
+"173D031CBDFEB0C5CBE4FFCB" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "D5EB3FB96FFFAFC5DBA47E5B";
+};
+"9EFC6A137729A03AD81777DC" = {
+"isa" = "PBXResourcesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"252E7859BE9594E555566109",
+"52257B60BA903BA6B20D276F",
+"B3A5616200757E05714AEC76",
+"C090458CE951C9D2102232B3",
+"173D031CBDFEB0C5CBE4FFCB",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"DDCA89495BBF56067A1805F1" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios.widgets";
+"GENERATE_INFOPLIST_FILE" = "NO";
+"INFOPLIST_FILE" = "Widgets/Info.plist";
+"APPLICATION_EXTENSION_API_ONLY" = "YES";
+"SKIP_INSTALL" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+};
+};
+"4DD241698AA2CCDC6D3F636C" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios.widgets";
+"GENERATE_INFOPLIST_FILE" = "NO";
+"INFOPLIST_FILE" = "Widgets/Info.plist";
+"APPLICATION_EXTENSION_API_ONLY" = "YES";
+"SKIP_INSTALL" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+};
+};
+"683FE091BA5DD1DF45B49119" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (
+"DDCA89495BBF56067A1805F1",
+"4DD241698AA2CCDC6D3F636C",
+);
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"9FC8C14920A5F6293EC93910" = {
+"isa" = "PBXNativeTarget";
+"buildConfigurationList" = "683FE091BA5DD1DF45B49119";
+"buildPhases" = (
+"4F94F9E4C90387CD8789BD2A",
+"A68F26C8B87E9E2E5353DC77",
+"9EFC6A137729A03AD81777DC",
+);
+"buildRules" = (
+);
+"dependencies" = (
+);
+"name" = "CalendarWidgets";
+"productName" = "CalendarWidgets";
+"productReference" = "322AFC7651D00AB265CB8AF7";
+"productType" = "com.apple.product-type.app-extension";
+};
+"ADD06210DF841584A1E33EF3" = {
+"isa" = "PBXContainerItemProxy";
+"containerPortal" = "98F54143AB4E86B28C3AFEE0";
+"proxyType" = 1;
+"remoteGlobalIDString" = "9FC8C14920A5F6293EC93910";
+"remoteInfo" = "CalendarWidgets";
+};
+"DE8A0BB7E900A62791C7A81A" = {
+"isa" = "PBXTargetDependency";
+"target" = "9FC8C14920A5F6293EC93910";
+"targetProxy" = "ADD06210DF841584A1E33EF3";
+};
+"118CC90CBF68A32E96FE5EA2" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "AF66894E561D59AB56FAE42D";
+};
+"33FEDFAA9E7B50B928A1DFB2" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "BDE2317EC3C8D0B86BA6376D";
+};
+"D102EE4311B3C549D3E0DF70" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "BC9D1AE40251F97508A594C2";
+};
+"6728BADBCA8EA8B41413066A" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "C9C5B1C9245471BE45D936B7";
+};
+"84B814C82F755C84B03C79F8" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "394B0D54D17AF20D0732B558";
+};
+"5E8B118123F3142BAB0EA8C2" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "B540FDF4E3361185A2BD4A80";
+};
+"CB1146044F4C3BBDFFB48646" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "C2F4E01B53680F11D9795B27";
+};
+"6FE31A6D2567D54403368AF3" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "778CE863592F552F14910980";
+};
+"AA120A80D01F1EC4BE83C976" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "04507A3D7BA17DB7CAA1E15E";
+};
+"B8F6A203841B671CA5D112F1" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "A6AFE3F93CF834F8B5D71027";
+};
+"54BD2F79110794D15B277576" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "B9CF6BED02583BEA078685F6";
+};
+"D1B832EAB121F23A2F98E744" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "CB1E4F43AA957DAAED6E5246";
+};
+"5E016A4675FA483CC3770A3B" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "4E16449AB9C35819185B4136";
+};
+"163B46BA48B26C0AB698648F" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "EC51217FB9A335BC5C24AC88";
+};
+"057E86FD16712C702CEF5ECF" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "508349B1B9C1EAE3C57DE898";
+};
+"EF3FC60ACFB977E432B7C746" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "E2E5EA8EAADC367CE1EC4EE7";
+};
+"9BA7B6997AF7FA84CA3C902E" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "806126DE12F3745BFDE26467";
+};
+"683AE2F3C3EB8D163A5007C9" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "AFA2A7170644D2F268BE8E3B";
+};
+"9673FC06FCF955C8E48C046F" = {
+"isa" = "PBXSourcesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"118CC90CBF68A32E96FE5EA2",
+"33FEDFAA9E7B50B928A1DFB2",
+"D102EE4311B3C549D3E0DF70",
+"6728BADBCA8EA8B41413066A",
+"84B814C82F755C84B03C79F8",
+"5E8B118123F3142BAB0EA8C2",
+"CB1146044F4C3BBDFFB48646",
+"6FE31A6D2567D54403368AF3",
+"AA120A80D01F1EC4BE83C976",
+"B8F6A203841B671CA5D112F1",
+"54BD2F79110794D15B277576",
+"D1B832EAB121F23A2F98E744",
+"5E016A4675FA483CC3770A3B",
+"163B46BA48B26C0AB698648F",
+"057E86FD16712C702CEF5ECF",
+"EF3FC60ACFB977E432B7C746",
+"9BA7B6997AF7FA84CA3C902E",
+"683AE2F3C3EB8D163A5007C9",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"29F73B9121E48F73C094437F" = {
+"isa" = "PBXFrameworksBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"916043ECD54FEF4399A92D1A" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "A7100EE64965AA0CC350C3BE";
+};
+"8FDCAFD486132AE339BEA421" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "F42BAB7C1A29B18225DE4690";
+};
+"626BB7345C3A009F01287BAF" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "AB7A2A5C7D171DF42F6201D4";
+};
+"D6EDACEBA6483A2A95D7DBF0" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "E2B69C9077F238FE54631436";
+};
+"A6B4AB8CCCE9ADBB0111DBF3" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "D5EB3FB96FFFAFC5DBA47E5B";
+};
+"68652546AB63A09C855968DB" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "6C36FFE920F24CEDB7CFDBFC";
+};
+"75312EEFF5020B9490A21835" = {
+"isa" = "PBXResourcesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"916043ECD54FEF4399A92D1A",
+"8FDCAFD486132AE339BEA421",
+"626BB7345C3A009F01287BAF",
+"D6EDACEBA6483A2A95D7DBF0",
+"A6B4AB8CCCE9ADBB0111DBF3",
+"68652546AB63A09C855968DB",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"74E949B4E624D0408B579743" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "322AFC7651D00AB265CB8AF7";
+"settings" = {
+"ATTRIBUTES" = (
+"RemoveHeadersOnCopy",
+);
+};
+};
+"CFFF27C96089B93150F3553B" = {
+"isa" = "PBXCopyFilesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"74E949B4E624D0408B579743",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+"dstPath" = "";
+"dstSubfolderSpec" = 13;
+"name" = "Embed App Extensions";
+};
+"069BF8F8B41A8DE5B2038ABA" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios";
+"GENERATE_INFOPLIST_FILE" = "NO";
+"INFOPLIST_FILE" = "App/Info.plist";
+"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+"ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES" = "AppIconLight AppIconDark";
+"ENABLE_PREVIEWS" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+};
+};
+"9DD163411D765A877CCDBCB4" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios";
+"GENERATE_INFOPLIST_FILE" = "NO";
+"INFOPLIST_FILE" = "App/Info.plist";
+"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+"ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES" = "AppIconLight AppIconDark";
+"ENABLE_PREVIEWS" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+};
+};
+"C49A01BD94EEDE245B809BB0" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (
+"069BF8F8B41A8DE5B2038ABA",
+"9DD163411D765A877CCDBCB4",
+);
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"09F8A3DC2CDA47C9A5C13F90" = {
+"isa" = "PBXNativeTarget";
+"buildConfigurationList" = "C49A01BD94EEDE245B809BB0";
+"buildPhases" = (
+"9673FC06FCF955C8E48C046F",
+"29F73B9121E48F73C094437F",
+"75312EEFF5020B9490A21835",
+"CFFF27C96089B93150F3553B",
+);
+"buildRules" = (
+);
+"dependencies" = (
+"DE8A0BB7E900A62791C7A81A",
+);
+"name" = "CalendarPhone";
+"productName" = "CalendarPhone";
+"productReference" = "D4BA3E507FFA613A63B5B840";
+"productType" = "com.apple.product-type.application";
+};
+"B992E8C0FDEB65105BA0DB5C" = {
+"isa" = "PBXContainerItemProxy";
+"containerPortal" = "98F54143AB4E86B28C3AFEE0";
+"proxyType" = 1;
+"remoteGlobalIDString" = "09F8A3DC2CDA47C9A5C13F90";
+"remoteInfo" = "CalendarPhone";
+};
+"0971420B86CF24ACAC6A6163" = {
+"isa" = "PBXTargetDependency";
+"target" = "09F8A3DC2CDA47C9A5C13F90";
+"targetProxy" = "B992E8C0FDEB65105BA0DB5C";
+};
+"DB7DE0A00B4A23CDF07D95EB" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "14BEC295B6E20E0D6A233329";
+};
+"AD897F61F172DF12B342E6C4" = {
+"isa" = "PBXSourcesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"DB7DE0A00B4A23CDF07D95EB",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"75D6B0519529C31101C85E3F" = {
+"isa" = "PBXFrameworksBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"4C21F682F139ED725ED04C6E" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios.tests";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/CalendarPhone.app/CalendarPhone";
+"BUNDLE_LOADER" = "$(TEST_HOST)";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+};
+};
+"C3F6F9679D8B726236BB5E27" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios.tests";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/CalendarPhone.app/CalendarPhone";
+"BUNDLE_LOADER" = "$(TEST_HOST)";
+"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+};
+};
+"3B440ED966BAC87F32CACC3A" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (
+"4C21F682F139ED725ED04C6E",
+"C3F6F9679D8B726236BB5E27",
+);
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"731290974D3D35D7BB92D598" = {
+"isa" = "PBXNativeTarget";
+"buildConfigurationList" = "3B440ED966BAC87F32CACC3A";
+"buildPhases" = (
+"AD897F61F172DF12B342E6C4",
+"75D6B0519529C31101C85E3F",
+);
+"buildRules" = (
+);
+"dependencies" = (
+"0971420B86CF24ACAC6A6163",
+);
+"name" = "CalendarPhoneTests";
+"productName" = "CalendarPhoneTests";
+"productReference" = "C905EF2668CD5F782E86FA88";
+"productType" = "com.apple.product-type.bundle.unit-test";
+};
+"E0F72C6F40F2905AB9D23FE6" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "A80E23AD773008CDCF4BE3D2";
+};
+"F6EFA051F419F4711E3D9831" = {
+"isa" = "PBXSourcesBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+"E0F72C6F40F2905AB9D23FE6",
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"6E587FEAA3068B024891CC44" = {
+"isa" = "PBXFrameworksBuildPhase";
+"buildActionMask" = 2147483647;
+"files" = (
+);
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"95637BF574C8DCE11356D7DA" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios.uitests";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"TEST_TARGET_NAME" = "CalendarPhone";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+};
+};
+"854D8A5989AF16C0024F8A9D" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+"SWIFT_VERSION" = "5.0";
+"TARGETED_DEVICE_FAMILY" = "1";
+"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+"CLANG_ENABLE_MODULES" = "YES";
+"SWIFT_EMIT_LOC_STRINGS" = "YES";
+"CODE_SIGN_STYLE" = "Automatic";
+"MARKETING_VERSION" = "0.0.34";
+"CURRENT_PROJECT_VERSION" = "34";
+"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+"PRODUCT_NAME" = "$(TARGET_NAME)";
+"DEVELOPMENT_LANGUAGE" = "en";
+"PRODUCT_BUNDLE_IDENTIFIER" = "net.moontool.MoonCalendar.ios.uitests";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"TEST_TARGET_NAME" = "CalendarPhone";
+"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+};
+};
+"CB12AB1332C3832BCAB2708E" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (
+"95637BF574C8DCE11356D7DA",
+"854D8A5989AF16C0024F8A9D",
+);
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"B3D334FEA39C103B302B509A" = {
+"isa" = "PBXNativeTarget";
+"buildConfigurationList" = "CB12AB1332C3832BCAB2708E";
+"buildPhases" = (
+"F6EFA051F419F4711E3D9831",
+"6E587FEAA3068B024891CC44",
+);
+"buildRules" = (
+);
+"dependencies" = (
+"0971420B86CF24ACAC6A6163",
+);
+"name" = "CalendarPhoneUITests";
+"productName" = "CalendarPhoneUITests";
+"productReference" = "E92EC71DE7B5B00D79567929";
+"productType" = "com.apple.product-type.bundle.ui-testing";
+};
+"89E1FD6268CC0F221A2BE178" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"ALWAYS_SEARCH_USER_PATHS" = "NO";
+"CLANG_ENABLE_MODULES" = "YES";
+"DEBUG_INFORMATION_FORMAT" = "dwarf";
+"ENABLE_TESTABILITY" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+};
+};
+"E6DE6C99132752C914FEF632" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"ALWAYS_SEARCH_USER_PATHS" = "NO";
+"CLANG_ENABLE_MODULES" = "YES";
+"DEBUG_INFORMATION_FORMAT" = "dwarf";
+"ENABLE_TESTABILITY" = "YES";
+"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+};
+};
+"862894B703A6DEDF96A9DD6C" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = (
+"89E1FD6268CC0F221A2BE178",
+"E6DE6C99132752C914FEF632",
+);
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"98F54143AB4E86B28C3AFEE0" = {
+"isa" = "PBXProject";
+"attributes" = {
+"LastUpgradeCheck" = "1600";
+"BuildIndependentTargetsInParallel" = "YES";
+};
+"buildConfigurationList" = "862894B703A6DEDF96A9DD6C";
+"compatibilityVersion" = "Xcode 14.0";
+"developmentRegion" = "en";
+"hasScannedForEncodings" = 0;
+"knownRegions" = (
+"en",
+"zh-Hans",
+"Base",
+);
+"mainGroup" = "DC76E9F0C0006E8F919E0C51";
+"productRefGroup" = "FBDC4F23F93125BBEEAE800C";
+"projectDirPath" = "";
+"projectRoot" = "";
+"targets" = (
+"9FC8C14920A5F6293EC93910",
+"09F8A3DC2CDA47C9A5C13F90",
+"731290974D3D35D7BB92D598",
+"B3D334FEA39C103B302B509A",
+);
+};
+};
+"rootObject" = "98F54143AB4E86B28C3AFEE0";
+}

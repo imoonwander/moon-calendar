@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Calendar — lunar calendar app icon</title>
+  <defs>
+    <mask id="crescent" maskUnits="userSpaceOnUse" x="360" y="450" width="300" height="300">
+      <rect x="360" y="450" width="300" height="300" fill="white"/>
+      <circle cx="572" cy="543" r="128" fill="black"/>
+    </mask>
+  </defs>
+  <rect x="88" y="88" width="848" height="848" rx="192" fill="#F7FBF8"/>
+  <g stroke="#3F927C" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="232" y="282" width="560" height="518" rx="72"/>
+    <path d="M252 410H772"/>
+  </g>
+  <path d="M366 228V316M658 228V316" fill="none" stroke="#3F927C" stroke-width="40" stroke-linecap="round"/>
+  <circle cx="512" cy="598" r="132" fill="#6CC5A3" mask="url(#crescent)"/>
+</svg>
